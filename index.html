@@ -1,0 +1,1728 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Розвиток емоційного інтелекту дошкільника — Intellect Baby!</title>
+    <style>
+        /* =========================================================
+           1. ПАСТЕЛЬНА ПАЛІТРА ТА БАЗОВІ СТИЛІ (100% ОФЛАЙН)
+           ========================================================= */
+        :root {
+            --bg-cream: #FFFBF4;
+            --mint: #E4F5EE;
+            --mint-border: #B3DEC9;
+            --mint-strong: #1B7A5A;
+            --sky: #E7F2FD;
+            --sky-border: #B4D4F4;
+            --sky-strong: #1D5F9C;
+            --peach: #FEEFE5;
+            --peach-border: #F5CBB0;
+            --peach-strong: #B54F18;
+            --lavender: #F2ECFC;
+            --lavender-border: #D2C2F0;
+            --lavender-strong: #5E3FA3;
+            --amber: #FFF5D6;
+            --amber-border: #EBD28C;
+            --amber-strong: #7D5B08;
+            --text: #34383E;
+            --text-muted: #5F6773;
+            --white: #FFFFFF;
+            --border: #E5E7EB;
+            --radius-lg: 24px;
+            --radius-md: 18px;
+            --radius-sm: 14px;
+            --shadow-sm: 0 4px 14px rgba(52, 56, 62, 0.06);
+            --shadow-md: 0 10px 26px rgba(52, 56, 62, 0.10);
+            --transition: 0.22s ease;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background: var(--bg-cream);
+            color: var(--text);
+            line-height: 1.55;
+            min-height: 100vh;
+            padding-bottom: 56px;
+            overflow-x: hidden;
+        }
+
+        /* =========================================================
+           2. ВЕРХНЯ ФІКСОВАНА ПАНЕЛЬ ТА НАВІГАЦІЯ
+           ========================================================= */
+        .top-bar {
+            position: sticky;
+            top: 0;
+            z-index: 60;
+            background: rgba(255, 251, 244, 0.94);
+            -webkit-backdrop-filter: blur(10px);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border);
+            box-shadow: 0 2px 10px rgba(52, 56, 62, 0.04);
+        }
+
+        .top-bar-inner {
+            max-width: 920px;
+            margin: 0 auto;
+            padding: 10px 16px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 800;
+            font-size: 0.95rem;
+        }
+
+        .brand-badge {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 34px;
+            height: 34px;
+            border-radius: 10px;
+            background: var(--lavender);
+            border: 1.5px solid var(--lavender-border);
+            font-size: 1.15rem;
+        }
+
+        .sound-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            min-height: 40px;
+            padding: 6px 14px;
+            border-radius: 999px;
+            border: 1.5px solid var(--sky-border);
+            background: var(--sky);
+            color: var(--sky-strong);
+            font-size: 0.84rem;
+            font-weight: 700;
+            cursor: pointer;
+            font-family: inherit;
+            transition: var(--transition);
+        }
+
+        .sound-btn.muted {
+            background: #EFEFEF;
+            border-color: #CFCFCF;
+            color: var(--text-muted);
+        }
+
+        .quick-nav {
+            max-width: 920px;
+            margin: 0 auto;
+            padding: 6px 16px 10px;
+            display: flex;
+            gap: 8px;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: none;
+        }
+
+        .quick-nav::-webkit-scrollbar {
+            display: none;
+        }
+
+        .quick-nav a {
+            flex-shrink: 0;
+            text-decoration: none;
+            font-size: 0.82rem;
+            font-weight: 700;
+            color: var(--text);
+            background: var(--white);
+            border: 1px solid var(--border);
+            padding: 7px 13px;
+            border-radius: 999px;
+            transition: var(--transition);
+        }
+
+        .quick-nav a:hover {
+            background: var(--lavender);
+            border-color: var(--lavender-border);
+            color: var(--lavender-strong);
+        }
+
+        /* =========================================================
+           3. КОНТЕЙНЕР ТА СЕКЦІЇ
+           ========================================================= */
+        .container {
+            max-width: 920px;
+            margin: 0 auto;
+            padding: 18px 16px 0;
+            display: flex;
+            flex-direction: column;
+            gap: 22px;
+        }
+
+        .section-card {
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            padding: 22px 18px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border);
+        }
+
+        @media (min-width: 640px) {
+            .section-card {
+                padding: 28px 26px;
+            }
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 5px 12px;
+            border-radius: 999px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .badge-lavender { background: var(--lavender); color: var(--lavender-strong); border: 1px solid var(--lavender-border); }
+        .badge-peach { background: var(--peach); color: var(--peach-strong); border: 1px solid var(--peach-border); }
+        .badge-sky { background: var(--sky); color: var(--sky-strong); border: 1px solid var(--sky-border); }
+        .badge-mint { background: var(--mint); color: var(--mint-strong); border: 1px solid var(--mint-border); }
+        .badge-amber { background: var(--amber); color: var(--amber-strong); border: 1px solid var(--amber-border); }
+
+        h1 {
+            font-size: clamp(1.5rem, 4.2vw, 2.15rem);
+            line-height: 1.24;
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            font-size: clamp(1.22rem, 3.2vw, 1.5rem);
+            line-height: 1.3;
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+
+        .lead {
+            font-size: 0.96rem;
+            color: var(--text-muted);
+            margin-bottom: 16px;
+        }
+
+        /* =========================================================
+           4. HERO ТА «ЕМОЦІЙНИЙ ТЕРМОМЕТР БАТЬКІВ»
+           ========================================================= */
+        .hero {
+            background: linear-gradient(145deg, var(--white) 0%, var(--lavender) 52%, var(--sky) 100%);
+            border: 1.5px solid var(--lavender-border);
+        }
+
+        .hero-note {
+            margin-top: 14px;
+            padding: 12px 15px;
+            border-radius: var(--radius-sm);
+            background: rgba(255, 255, 255, 0.88);
+            border: 1px solid var(--amber-border);
+            font-size: 0.92rem;
+            font-weight: 600;
+        }
+
+        .thermo-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            margin-bottom: 14px;
+        }
+
+        @media (min-width: 640px) {
+            .thermo-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+
+        .thermo-btn {
+            min-height: 76px;
+            padding: 12px 10px;
+            border-radius: var(--radius-md);
+            border: 2px solid var(--border);
+            background: var(--bg-cream);
+            color: var(--text);
+            font-family: inherit;
+            font-size: 0.9rem;
+            font-weight: 800;
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+            transition: var(--transition);
+        }
+
+        .thermo-btn .emoji {
+            font-size: 1.6rem;
+            line-height: 1;
+        }
+
+        .thermo-btn:hover {
+            transform: translateY(-2px);
+            border-color: var(--lavender-border);
+        }
+
+        .thermo-btn.active {
+            background: var(--lavender);
+            border-color: var(--lavender-strong);
+            color: var(--lavender-strong);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .thermo-reply {
+            padding: 14px 16px;
+            border-radius: var(--radius-md);
+            background: var(--mint);
+            border: 1.5px solid var(--mint-border);
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--text);
+            min-height: 54px;
+            display: flex;
+            align-items: center;
+        }
+
+        /* =========================================================
+           5. МОДУЛЬ 1: КАРТА ЕМОЦІЙ (UA + EN)
+           ========================================================= */
+        .speech-fallback {
+            display: none;
+            margin-bottom: 14px;
+            padding: 11px 14px;
+            border-radius: var(--radius-sm);
+            background: var(--amber);
+            border: 1px solid var(--amber-border);
+            color: var(--amber-strong);
+            font-size: 0.88rem;
+            font-weight: 600;
+        }
+
+        .emotions-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 14px;
+        }
+
+        @media (min-width: 600px) {
+            .emotions-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .emotion-card {
+            border-radius: var(--radius-md);
+            padding: 16px;
+            border: 2px solid var(--border);
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            transition: var(--transition);
+        }
+
+        .emotion-card:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .em-happy { background: var(--amber); border-color: var(--amber-border); }
+        .em-sad { background: var(--sky); border-color: var(--sky-border); }
+        .em-angry { background: var(--peach); border-color: var(--peach-border); }
+        .em-scared { background: var(--lavender); border-color: var(--lavender-border); }
+        .em-calm { background: var(--mint); border-color: var(--mint-border); }
+
+        .emotion-head {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .emotion-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 16px;
+            background: var(--white);
+            border: 1.5px solid var(--border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.9rem;
+            flex-shrink: 0;
+        }
+
+        .emotion-en {
+            font-size: 1.35rem;
+            font-weight: 900;
+            line-height: 1.15;
+        }
+
+        .emotion-tr {
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: var(--sky-strong);
+        }
+
+        .emotion-ua {
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: var(--text-muted);
+        }
+
+        .emotion-tip {
+            background: rgba(255, 255, 255, 0.88);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+            padding: 10px 12px;
+            font-size: 0.9rem;
+        }
+
+        .speak-btn {
+            min-height: 44px;
+            padding: 9px 14px;
+            border-radius: 12px;
+            border: 1.5px solid var(--sky-border);
+            background: var(--white);
+            color: var(--sky-strong);
+            font-size: 0.86rem;
+            font-weight: 800;
+            cursor: pointer;
+            font-family: inherit;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            margin-top: auto;
+        }
+
+        .speak-btn.speaking {
+            background: var(--peach);
+            border-color: var(--peach-strong);
+            color: var(--peach-strong);
+        }
+
+        /* =========================================================
+           6. МОДУЛЬ 2: ТРЕНАЖЕР «РЕАКЦІЯ ДОРОСЛОГО»
+           ========================================================= */
+        .quiz-progress {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 12px;
+            font-size: 0.9rem;
+            font-weight: 800;
+            color: var(--sky-strong);
+        }
+
+        .situation-box {
+            padding: 16px;
+            border-radius: var(--radius-md);
+            background: var(--bg-cream);
+            border: 1.5px solid var(--border);
+            margin-bottom: 14px;
+        }
+
+        .situation-title {
+            font-size: 1.05rem;
+            font-weight: 800;
+            margin-bottom: 6px;
+            color: var(--text);
+        }
+
+        .situation-text {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+        }
+
+        .options-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-bottom: 14px;
+        }
+
+        .option-btn {
+            width: 100%;
+            min-height: 52px;
+            padding: 12px 15px;
+            border-radius: var(--radius-sm);
+            border: 2px solid var(--border);
+            background: var(--white);
+            color: var(--text);
+            font-family: inherit;
+            font-size: 0.94rem;
+            font-weight: 700;
+            text-align: left;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .option-btn:hover:not(:disabled) {
+            border-color: var(--sky-border);
+            background: var(--sky);
+        }
+
+        .option-btn.correct {
+            border-color: var(--mint-strong);
+            background: var(--mint);
+            color: var(--mint-strong);
+        }
+
+        .option-btn.wrong {
+            border-color: #D9534F;
+            background: #FFF1F0;
+            color: #B43733;
+        }
+
+        .feedback-box {
+            display: none;
+            padding: 14px 16px;
+            border-radius: var(--radius-md);
+            background: var(--sky);
+            border: 1.5px solid var(--sky-border);
+            font-size: 0.93rem;
+            margin-bottom: 14px;
+            animation: fadeIn 0.24s ease;
+        }
+
+        .feedback-box.show {
+            display: block;
+        }
+
+        /* =========================================================
+           7. МОДУЛЬ 3: ПРАКТИКУМ (3 ВКЛАДКИ)
+           ========================================================= */
+        .tabs-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 16px;
+        }
+
+        .tab-btn {
+            min-height: 44px;
+            padding: 9px 15px;
+            border-radius: 999px;
+            border: 1.5px solid var(--border);
+            background: var(--bg-cream);
+            color: var(--text);
+            font-family: inherit;
+            font-size: 0.88rem;
+            font-weight: 800;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .tab-btn.active {
+            background: var(--lavender);
+            border-color: var(--lavender-strong);
+            color: var(--lavender-strong);
+        }
+
+        .tab-panel {
+            display: none;
+            animation: fadeIn 0.24s ease;
+        }
+
+        .tab-panel.active {
+            display: block;
+        }
+
+        /* Вкладка 1: Дихання */
+        .breath-wrap {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 16px;
+            padding: 20px 14px;
+            border-radius: var(--radius-md);
+            background: var(--sky);
+            border: 1.5px solid var(--sky-border);
+            text-align: center;
+        }
+
+        .cloud-circle {
+            width: 132px;
+            height: 132px;
+            border-radius: 50%;
+            background: var(--white);
+            border: 3px solid var(--sky-strong);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            box-shadow: var(--shadow-sm);
+            transition: transform 3.2s ease-in-out;
+        }
+
+        .cloud-circle.inhale {
+            transform: scale(1.26);
+        }
+
+        .breath-label {
+            font-size: 1.12rem;
+            font-weight: 800;
+            color: var(--sky-strong);
+            min-height: 28px;
+        }
+
+        /* Вкладка 2: Обійми Duckling */
+        .hug-box {
+            padding: 20px 16px;
+            border-radius: var(--radius-md);
+            background: var(--peach);
+            border: 1.5px solid var(--peach-border);
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .duckling-emoji {
+            font-size: 3.4rem;
+            transition: transform 0.28s ease;
+            cursor: pointer;
+            -webkit-user-select: none;
+            user-select: none;
+        }
+
+        .duckling-emoji.hugged {
+            transform: scale(1.24) rotate(-6deg);
+        }
+
+        .hug-phrase {
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--peach-strong);
+            min-height: 28px;
+        }
+
+        /* Вкладка 3: Сортування «Коробка слів-помічників» */
+        .sort-pool {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            min-height: 62px;
+            padding: 12px;
+            border-radius: var(--radius-md);
+            background: var(--bg-cream);
+            border: 2px dashed #C7CDD6;
+            margin-bottom: 14px;
+            justify-content: center;
+        }
+
+        .sort-chip {
+            min-height: 44px;
+            padding: 8px 14px;
+            border-radius: 999px;
+            border: 2px solid var(--lavender-border);
+            background: var(--white);
+            color: var(--text);
+            font-family: inherit;
+            font-size: 0.9rem;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+            -webkit-user-select: none;
+            user-select: none;
+        }
+
+        .sort-chip.selected {
+            background: var(--lavender);
+            border-color: var(--lavender-strong);
+            color: var(--lavender-strong);
+            transform: scale(1.04);
+        }
+
+        .boxes-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+
+        @media (min-width: 600px) {
+            .boxes-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .sort-box {
+            min-height: 120px;
+            padding: 14px;
+            border-radius: var(--radius-md);
+            border: 2px dashed #B8C2CC;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .sort-box.helper {
+            background: var(--mint);
+            border-color: var(--mint-border);
+        }
+
+        .sort-box.blocker {
+            background: var(--peach);
+            border-color: var(--peach-border);
+        }
+
+        .sort-box.drag-over {
+            border-style: solid;
+            transform: scale(1.01);
+        }
+
+        .sort-box-title {
+            font-size: 0.95rem;
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+
+        .sort-box-items {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .placed-tag {
+            padding: 5px 10px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.92);
+            border: 1px solid var(--border);
+            font-size: 0.84rem;
+            font-weight: 700;
+        }
+
+        .sort-msg {
+            min-height: 24px;
+            font-size: 0.92rem;
+            font-weight: 700;
+            color: var(--mint-strong);
+            margin-bottom: 10px;
+        }
+
+        /* =========================================================
+           8. МОДУЛЬ 4: МІНІ-ПЛАН НА 7 ДНІВ (localStorage)
+           ========================================================= */
+        .progress-head {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.9rem;
+            font-weight: 800;
+            color: var(--mint-strong);
+            margin-bottom: 6px;
+        }
+
+        .progress-track {
+            width: 100%;
+            height: 12px;
+            border-radius: 999px;
+            background: #E6E9EE;
+            overflow: hidden;
+            margin-bottom: 14px;
+        }
+
+        .progress-fill {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(90deg, var(--mint-strong), #4BB591);
+            transition: width 0.3s ease;
+        }
+
+        .checklist-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-bottom: 14px;
+        }
+
+        .check-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            padding: 12px 14px;
+            border-radius: var(--radius-sm);
+            border: 2px solid var(--border);
+            background: #FCFCFD;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .check-row.done {
+            background: var(--mint);
+            border-color: var(--mint-strong);
+        }
+
+        .check-row input {
+            width: 22px;
+            height: 22px;
+            margin-top: 2px;
+            accent-color: var(--mint-strong);
+            flex-shrink: 0;
+            cursor: pointer;
+        }
+
+        .check-day {
+            font-size: 0.95rem;
+            font-weight: 800;
+        }
+
+        .check-row.done .check-day {
+            text-decoration: line-through;
+            color: var(--mint-strong);
+        }
+
+        .check-desc {
+            font-size: 0.88rem;
+            color: var(--text-muted);
+        }
+
+        /* =========================================================
+           9. ПІДСУМОК, КНОПКИ, ФУТЕР, ТОСТ
+           ========================================================= */
+        .offline-box {
+            padding: 16px 18px;
+            border-radius: var(--radius-md);
+            background: var(--amber);
+            border: 1.5px solid var(--amber-border);
+            margin-bottom: 16px;
+        }
+
+        .offline-box h3 {
+            font-size: 1rem;
+            color: var(--amber-strong);
+            margin-bottom: 8px;
+        }
+
+        .offline-box ul {
+            padding-left: 20px;
+            font-size: 0.92rem;
+        }
+
+        .offline-box li + li {
+            margin-top: 5px;
+        }
+
+        .export-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 10px;
+        }
+
+        @media (min-width: 580px) {
+            .export-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .btn-primary, .btn-peach, .btn-secondary {
+            min-height: 48px;
+            padding: 11px 18px;
+            border-radius: var(--radius-sm);
+            font-size: 0.92rem;
+            font-weight: 800;
+            cursor: pointer;
+            font-family: inherit;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            transition: var(--transition);
+        }
+
+        .btn-primary {
+            border: 1.5px solid var(--sky-strong);
+            background: var(--sky-strong);
+            color: var(--white);
+        }
+
+        .btn-peach {
+            border: 1.5px solid var(--peach-border);
+            background: var(--peach);
+            color: var(--peach-strong);
+        }
+
+        .btn-secondary {
+            border: 1.5px solid #CFD5DC;
+            background: var(--white);
+            color: var(--text);
+        }
+
+        .btn-primary:hover, .btn-peach:hover, .btn-secondary:hover {
+            transform: translateY(-1px);
+            filter: brightness(0.98);
+        }
+
+        .btn-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .footer {
+            text-align: center;
+            font-size: 0.92rem;
+            color: var(--text-muted);
+            padding: 8px 12px 10px;
+        }
+
+        .toast {
+            position: fixed;
+            bottom: 20px;
+            left: 50%;
+            transform: translate(-50%, 24px);
+            background: var(--text);
+            color: var(--white);
+            padding: 11px 18px;
+            border-radius: 999px;
+            font-size: 0.88rem;
+            font-weight: 700;
+            box-shadow: var(--shadow-md);
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.22s ease, transform 0.22s ease;
+            z-index: 100;
+            max-width: 92vw;
+            text-align: center;
+        }
+
+        .toast.show {
+            opacity: 1;
+            transform: translate(-50%, 0);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(5px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ВЕРХНЯ ПАНЕЛЬ -->
+    <header class="top-bar">
+        <div class="top-bar-inner">
+            <a href="#intro" class="brand">
+                <span class="brand-badge">💛</span>
+                <span>Intellect Baby!</span>
+            </a>
+            <button type="button" id="soundToggle" class="sound-btn" aria-label="Увімкнути або вимкнути звукові ефекти">
+                <span id="soundIcon">🔔</span>
+                <span id="soundText">Звук: увімк</span>
+            </button>
+        </div>
+        <nav class="quick-nav" aria-label="Розділи тренінгу">
+            <a href="#thermometer">🌡️ Термометр</a>
+            <a href="#module1">😊 Карта емоцій</a>
+            <a href="#module2">💬 Реакція дорослого</a>
+            <a href="#module3">☁️ Практикум</a>
+            <a href="#module4">✅ План на 7 днів</a>
+            <a href="#summary">📋 Конспект</a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <!-- HERO -->
+        <section id="intro" class="section-card hero">
+            <span class="badge badge-lavender">Білінгвальна парціальна програма «Intellect Baby!» • 4-й рік життя</span>
+            <h1>Онлайн-тренінг «Розвиток емоційного інтелекту дошкільника»</h1>
+            <p>
+                Ласкаво просимо, турботливі батьки! Разом із <strong>Duckling</strong> (Каченятком) ми м’яко й без тиску навчимося помічати, називати українською та англійською емоції малюка (3–4 роки) й підтримувати його в щоденних ситуаціях.
+            </p>
+            <div class="hero-note">
+                🌿 Усього <strong>3–5 хвилин теплої уваги щодня</strong> допомагають дитині почуватися в безпеці та краще розуміти себе.
+            </div>
+        </section>
+
+        <!-- ЕМОЦІЙНИЙ ТЕРМОМЕТР БАТЬКІВ -->
+        <section id="thermometer" class="section-card">
+            <span class="badge badge-peach">Крок 0 • Турбота про себе</span>
+            <h2>Емоційний термометр батьків</h2>
+            <p class="lead">Як ви почуваєтеся прямо зараз? Спокій і підтримка починаються з вас.</p>
+
+            <div class="thermo-grid">
+                <button type="button" class="thermo-btn" data-mood="calm">
+                    <span class="emoji">😌</span>
+                    <span>Спокійно</span>
+                </button>
+                <button type="button" class="thermo-btn" data-mood="tired">
+                    <span class="emoji">😮‍💨</span>
+                    <span>Втомлено</span>
+                </button>
+                <button type="button" class="thermo-btn" data-mood="worried">
+                    <span class="emoji">😟</span>
+                    <span>Тривожно</span>
+                </button>
+                <button type="button" class="thermo-btn" data-mood="joy">
+                    <span class="emoji">😊</span>
+                    <span>Радісно</span>
+                </button>
+            </div>
+            <div id="thermoReply" class="thermo-reply">
+                Оберіть ваш стан вище, щоб отримати теплу фразу підтримки.
+            </div>
+        </section>
+
+        <!-- МОДУЛЬ 1: КАРТА ЕМОЦІЙ -->
+        <section id="module1" class="section-card">
+            <span class="badge badge-sky">Модуль 1 • Словник почуттів (UA + EN)</span>
+            <h2>Карта емоцій</h2>
+            <p class="lead">5 базових емоцій для дітей 3–4 років. Натискайте «Послухати», щоб почути англійську вимову.</p>
+
+            <div id="speechFallback" class="speech-fallback">
+                ℹ️ Ваш браузер не підтримує синтез мови (speechSynthesis). Орієнтуйтеся, будь ласка, на українську транскрипцію на кожній картці!
+            </div>
+
+            <div id="emotionsGrid" class="emotions-grid"></div>
+        </section>
+
+        <!-- МОДУЛЬ 2: ТРЕНАЖЕР «РЕАКЦІЯ ДОРОСЛОГО» -->
+        <section id="module2" class="section-card">
+            <span class="badge badge-peach">Модуль 2 • Життєві кейси</span>
+            <h2>Тренажер «Реакція дорослого»</h2>
+            <p class="lead">Оберіть найм’якіший і найпідтримуючіший варіант відповіді у 4 щоденних ситуаціях.</p>
+
+            <div class="quiz-progress">
+                <span id="quizCounter">Ситуація 1 з 4</span>
+                <span id="quizScore">Правильно: 0 / 4</span>
+            </div>
+
+            <div id="situationBox" class="situation-box"></div>
+            <div id="optionsList" class="options-list"></div>
+            <div id="feedbackBox" class="feedback-box"></div>
+
+            <div class="btn-row">
+                <button type="button" id="nextSituationBtn" class="btn-primary" style="display:none;">Наступна ситуація →</button>
+                <button type="button" id="restartQuizBtn" class="btn-secondary">↺ Пройти тренажер ще раз</button>
+            </div>
+        </section>
+
+        <!-- МОДУЛЬ 3: ПРАКТИКУМ -->
+        <section id="module3" class="section-card">
+            <span class="badge badge-lavender">Модуль 3 • Практикум</span>
+            <h2>Три короткі техніки підтримки</h2>
+            <p class="lead">Обирайте вкладку нижче та спробуйте прямо зараз.</p>
+
+            <div class="tabs-row" role="tablist">
+                <button type="button" class="tab-btn active" data-tab="tab-breath" role="tab" aria-selected="true">☁️ Подихай як хмаринка</button>
+                <button type="button" class="tab-btn" data-tab="tab-hug" role="tab" aria-selected="false">🐥 Обійми Duckling</button>
+                <button type="button" class="tab-btn" data-tab="tab-sort" role="tab" aria-selected="false">📦 Коробка слів-помічників</button>
+            </div>
+
+            <!-- Вкладка 1: Дихання -->
+            <div id="tab-breath" class="tab-panel active">
+                <div class="breath-wrap">
+                    <div id="cloudCircle" class="cloud-circle" aria-hidden="true">☁️</div>
+                    <div id="breathLabel" class="breath-label">Натисніть «Почати дихання»</div>
+                    <p style="font-size:0.9rem;color:var(--text-muted);max-width:440px;">
+                        Вдихніть носиком на 3 рахунки (хмаринка росте) і плавно видихніть ротиком (хмаринка зменшується).
+                    </p>
+                    <div class="btn-row">
+                        <button type="button" id="toggleBreathBtn" class="btn-primary">▶ Почати дихання</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Вкладка 2: Обійми Duckling -->
+            <div id="tab-hug" class="tab-panel">
+                <div class="hug-box">
+                    <div id="ducklingEmoji" class="duckling-emoji" role="button" tabindex="0" aria-label="Обійняти Duckling">🐥</div>
+                    <div id="hugPhrase" class="hug-phrase">Натисніть на Duckling або кнопку нижче, щоб обійняти</div>
+                    <button type="button" id="hugBtn" class="btn-peach">🤗 Обійняти Duckling</button>
+                </div>
+            </div>
+
+            <!-- Вкладка 3: Сортування «Коробка слів-помічників» -->
+            <div id="tab-sort" class="tab-panel">
+                <p style="font-size:0.92rem;color:var(--text-muted);margin-bottom:10px;">
+                    Перетягніть фразу мишею/пальцем <strong>або</strong> натисніть на фразу, а потім — на відповідну коробку.
+                </p>
+                <div id="sortPool" class="sort-pool"></div>
+                <div class="boxes-grid">
+                    <div id="boxHelper" class="sort-box helper" data-type="helper">
+                        <div class="sort-box-title">💚 Слова-помічники (підтримують)</div>
+                        <div class="sort-box-items"></div>
+                    </div>
+                    <div id="boxBlocker" class="sort-box blocker" data-type="blocker">
+                        <div class="sort-box-title">🧡 Слова-перешкоди (гальмують емоції)</div>
+                        <div class="sort-box-items"></div>
+                    </div>
+                </div>
+                <div id="sortMsg" class="sort-msg" aria-live="polite"></div>
+                <button type="button" id="resetSortBtn" class="btn-secondary">↺ Перемішати фрази</button>
+            </div>
+        </section>
+
+        <!-- МОДУЛЬ 4: МІНІ-ПЛАН НА 7 ДНІВ -->
+        <section id="module4" class="section-card">
+            <span class="badge badge-mint">Модуль 4 • Щоденні кроки</span>
+            <h2>Міні-план на 7 днів</h2>
+            <p class="lead">Відмічайте виконані дні — прогрес автоматично зберігається у вашому браузері.</p>
+
+            <div class="progress-head">
+                <span>Прогрес тижня</span>
+                <span id="checklistCount">0 / 7 днів</span>
+            </div>
+            <div class="progress-track">
+                <div id="checklistFill" class="progress-fill"></div>
+            </div>
+
+            <div id="checklistGrid" class="checklist-grid"></div>
+            <button type="button" id="resetChecklistBtn" class="btn-secondary">↺ Очистити відмітки</button>
+        </section>
+
+        <!-- ПІДСУМОК ТА ЕКСПОРТ -->
+        <section id="summary" class="section-card">
+            <span class="badge badge-amber">Підсумок • Пам’ятка</span>
+            <h2>Версія без гаджетів і конспект</h2>
+
+            <div class="offline-box">
+                <h3>📝 Версія без гаджетів</h3>
+                <ul>
+                    <li>Намалюйте на папері 5 смайликів-емоцій (радісний, сумний, сердитий, наляканий, спокійний) і запитуйте ввечері: «Який ти сьогодні?».</li>
+                    <li>Створіть «куточок спокою» з м’якою подушкою та улюбленою іграшкою — туди можна піти подихати, коли важко.</li>
+                    <li>Проговорюйте власні почуття простими словами: «Я трішки втомилася, але я тебе люблю і зараз поп’ю води».</li>
+                </ul>
+            </div>
+
+            <div class="export-grid">
+                <button type="button" id="copyBtn" class="btn-primary">📋 Скопіювати конспект у чат</button>
+                <button type="button" id="downloadBtn" class="btn-peach">💾 Завантажити пам’ятку (.txt)</button>
+            </div>
+        </section>
+
+        <footer class="footer">
+            Білінгвальна парціальна програма «Intellect Baby!» • Онлайн-тренінг для батьків
+        </footer>
+
+    </main>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script>
+        (function () {
+            "use strict";
+
+            /* ---------------------------------------------------------
+               1. ЗВУКОВІ ЕФЕКТИ (Web Audio API)
+               --------------------------------------------------------- */
+            var soundOn = true;
+            var audioCtx = null;
+
+            function playTone(type) {
+                if (!soundOn) return;
+                try {
+                    var AC = window.AudioContext || window.webkitAudioContext;
+                    if (!AC) return;
+                    if (!audioCtx) audioCtx = new AC();
+                    if (audioCtx.state === "suspended") audioCtx.resume();
+
+                    var now = audioCtx.currentTime;
+                    var osc = audioCtx.createOscillator();
+                    var gain = audioCtx.createGain();
+                    osc.connect(gain);
+                    gain.connect(audioCtx.destination);
+
+                    if (type === "success") {
+                        osc.type = "triangle";
+                        osc.frequency.setValueAtTime(523.25, now);
+                        osc.frequency.setValueAtTime(659.25, now + 0.08);
+                        osc.frequency.setValueAtTime(783.99, now + 0.16);
+                        gain.gain.setValueAtTime(0.08, now);
+                        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.30);
+                        osc.start(now);
+                        osc.stop(now + 0.31);
+                    } else if (type === "soft") {
+                        osc.type = "sine";
+                        osc.frequency.setValueAtTime(340, now);
+                        osc.frequency.exponentialRampToValueAtTime(260, now + 0.15);
+                        gain.gain.setValueAtTime(0.06, now);
+                        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.18);
+                        osc.start(now);
+                        osc.stop(now + 0.19);
+                    } else {
+                        osc.type = "sine";
+                        osc.frequency.setValueAtTime(480, now);
+                        osc.frequency.exponentialRampToValueAtTime(560, now + 0.06);
+                        gain.gain.setValueAtTime(0.05, now);
+                        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.08);
+                        osc.start(now);
+                        osc.stop(now + 0.09);
+                    }
+                } catch (e) {}
+            }
+
+            var soundToggle = document.getElementById("soundToggle");
+            var soundIcon = document.getElementById("soundIcon");
+            var soundText = document.getElementById("soundText");
+
+            soundToggle.addEventListener("click", function () {
+                soundOn = !soundOn;
+                soundToggle.classList.toggle("muted", !soundOn);
+                soundIcon.textContent = soundOn ? "🔔" : "🔕";
+                soundText.textContent = soundOn ? "Звук: увімк" : "Звук: вимк";
+                if (soundOn) playTone("click");
+            });
+
+            /* ---------------------------------------------------------
+               2. ТОСТ-ПОВІДОМЛЕННЯ
+               --------------------------------------------------------- */
+            var toastEl = document.getElementById("toast");
+            var toastTimer = null;
+
+            function showToast(msg) {
+                toastEl.textContent = msg;
+                toastEl.classList.add("show");
+                clearTimeout(toastTimer);
+                toastTimer = setTimeout(function () {
+                    toastEl.classList.remove("show");
+                }, 2500);
+            }
+
+            /* ---------------------------------------------------------
+               3. ЕМОЦІЙНИЙ ТЕРМОМЕТР БАТЬКІВ
+               --------------------------------------------------------- */
+            var MOOD_REPLIES = {
+                calm: "Чудово! Ваш спокій — найкраща опора для дитини. Передайте їй частинку цього тепла сьогодні.",
+                tired: "Ви робите дуже багато! Дозвольте собі 2 хвилини тиші й ковток теплої води — ви не зобов’язані бути ідеальними.",
+                worried: "Тривога — нормальна реакція турботливих батьків. Подихайте повільно: тут і зараз ви поруч, і цього достатньо.",
+                joy: "Яка чудова енергія! Поділіться усмішкою й обіймами з малюком — радість запам’ятовується назавжди."
+            };
+
+            var thermoReply = document.getElementById("thermoReply");
+            document.querySelectorAll(".thermo-btn").forEach(function (btn) {
+                btn.addEventListener("click", function () {
+                    document.querySelectorAll(".thermo-btn").forEach(function (b) { b.classList.remove("active"); });
+                    btn.classList.add("active");
+                    thermoReply.textContent = MOOD_REPLIES[btn.getAttribute("data-mood")] || "";
+                    playTone("success");
+                });
+            });
+
+            /* ---------------------------------------------------------
+               4. МОДУЛЬ 1: КАРТА ЕМОЦІЙ (speechSynthesis + fallback)
+               --------------------------------------------------------- */
+            var hasSpeech = ("speechSynthesis" in window) && (typeof window.SpeechSynthesisUtterance !== "undefined");
+            if (!hasSpeech) {
+                document.getElementById("speechFallback").style.display = "block";
+            }
+
+            var activeSpeakBtn = null;
+            function speak(text, btn) {
+                playTone("click");
+                if (!hasSpeech) {
+                    showToast("Озвучення недоступне — орієнтуйтеся на транскрипцію");
+                    return;
+                }
+                try {
+                    window.speechSynthesis.cancel();
+                    if (activeSpeakBtn) activeSpeakBtn.classList.remove("speaking");
+
+                    var u = new SpeechSynthesisUtterance(text);
+                    var voices = window.speechSynthesis.getVoices();
+                    var en = voices.find(function (v) { return v.lang === "en-US"; }) ||
+                             voices.find(function (v) { return v.lang === "en-GB"; }) ||
+                             voices.find(function (v) { return v.lang && v.lang.indexOf("en") === 0; });
+                    if (en) u.voice = en;
+                    u.lang = en ? en.lang : "en-US";
+                    u.rate = 0.88;
+
+                    if (btn) {
+                        btn.classList.add("speaking");
+                        activeSpeakBtn = btn;
+                    }
+                    u.onend = function () {
+                        if (btn) btn.classList.remove("speaking");
+                        if (activeSpeakBtn === btn) activeSpeakBtn = null;
+                    };
+                    u.onerror = function () {
+                        if (btn) btn.classList.remove("speaking");
+                        if (activeSpeakBtn === btn) activeSpeakBtn = null;
+                    };
+                    window.speechSynthesis.speak(u);
+                } catch (e) {
+                    showToast("Озвучення тимчасово недоступне");
+                }
+            }
+
+            var EMOTIONS = [
+                { icon: "😊", en: "Happy", tr: "[хепі]", ua: "Радісний / щасливий", tip: "«Я бачу, ти дуже радий! Мені теж приємно!»", say: "I am happy", cls: "em-happy" },
+                { icon: "😢", en: "Sad", tr: "[сед]", ua: "Сумний", tip: "«Тобі сумно, і це нормально. Я поруч, можна поплакати».", say: "I am sad", cls: "em-sad" },
+                { icon: "😠", en: "Angry", tr: "[енґрі]", ua: "Сердитий", tip: "«Ти злишся, бо не вийшло. Давай разом подихаємо».", say: "I am angry", cls: "em-angry" },
+                { icon: "😨", en: "Scared", tr: "[скеад]", ua: "Наляканий", tip: "«Тобі страшно? Ходи обійму тебе — ти в безпеці».", say: "I am scared", cls: "em-scared" },
+                { icon: "😌", en: "Calm", tr: "[ка:м]", ua: "Спокійний", tip: "«Ми подихали як хмаринка — тепер нам спокійно».", say: "I am calm", cls: "em-calm" }
+            ];
+
+            var emotionsGrid = document.getElementById("emotionsGrid");
+            EMOTIONS.forEach(function (em) {
+                var card = document.createElement("article");
+                card.className = "emotion-card " + em.cls;
+                card.innerHTML =
+                    '<div class="emotion-head">' +
+                        '<div class="emotion-icon" aria-hidden="true">' + em.icon + '</div>' +
+                        '<div>' +
+                            '<div class="emotion-en">' + em.en + '</div>' +
+                            '<div class="emotion-tr">' + em.tr + '</div>' +
+                            '<div class="emotion-ua">' + em.ua + '</div>' +
+                        '</div>' +
+                    '</div>' +
+                    '<div class="emotion-tip">' + em.tip + '</div>' +
+                    '<button type="button" class="speak-btn" data-say="' + em.say + '">🔊 Послухати «' + em.say + '»</button>';
+
+                card.querySelector(".speak-btn").addEventListener("click", function () {
+                    speak(this.getAttribute("data-say"), this);
+                });
+                emotionsGrid.appendChild(card);
+            });
+
+            /* ---------------------------------------------------------
+               5. МОДУЛЬ 2: ТРЕНАЖЕР «РЕАКЦІЯ ДОРОСЛОГО»
+               --------------------------------------------------------- */
+            var SITUATIONS = [
+                {
+                    title: "Ситуація 1: Упала вежа з кубиків",
+                    text: "Малюк будував вежу, вона розсипалася — дитина плаче й кидає кубики.",
+                    options: [
+                        { text: "«Не реви через дрібниці, зараз знову складеш!»", correct: false },
+                        { text: "«Ти засмутився і злишся, бо вежа впала. Я поруч, давай подихаємо й спробуємо разом».", correct: true },
+                        { text: "«Кидати кубики погано, я їх заберу!»", correct: false }
+                    ],
+                    explain: "Коли ми спочатку називаємо емоцію дитини («засмутився і злишся»), її нервова система заспокоюється швидше, і вона готова прийняти допомогу."
+                },
+                {
+                    title: "Ситуація 2: Не хоче йти додому з майданчика",
+                    text: "Час повертатися, а дитина кричить і падає на траву.",
+                    options: [
+                        { text: "«Тобі дуже хочеться ще погратися. Ми йдемо додому, але давай оберемо: підемо як зайчики чи як каченята?»", correct: true },
+                        { text: "«Усі діти вже пішли, тільки ти вередуєш!»", correct: false },
+                        { text: "Мовчки взяти на руки й піти, не пояснюючи.", correct: false }
+                    ],
+                    explain: "Прийняття бажання + маленький вибір без тиску («зайчики чи каченята») допомагає малюку зберегти відчуття контролю."
+                },
+                {
+                    title: "Ситуація 3: Злякався гучного звуку",
+                    text: "Поруч різко зашумів пилосос або проїхала вантажівка, дитина притискається до вас.",
+                    options: [
+                        { text: "«Та чого ти боїшся? Ти ж уже великий!»", correct: false },
+                        { text: "«Цей звук справді був гучним, ти злякався. Я тримаю тебе, ти в безпеці».", correct: true },
+                        { text: "«Не вигадуй, це просто машина».", correct: false }
+                    ],
+                    explain: "Фраза «ти в безпеці» і тілесний контакт формують довіру й учать дитину звертатися по підтримку, коли страшно."
+                },
+                {
+                    title: "Ситуація 4: Не хоче ділитися іграшкою",
+                    text: "Інший малюк просить машинку, а ваша дитина ховає її за спину.",
+                    options: [
+                        { text: "«Не будь жадібним, дай погратися!»", correct: false },
+                        { text: "Забрати машинку й віддати іншому малюку.", correct: false },
+                        { text: "«Ти зараз граєшся цією машинкою. Коли закінчиш — зможеш дати, або запропонуємо другу іграшку».", correct: true }
+                    ],
+                    explain: "Ділитися добровільно дитина вчиться через повагу до власних меж. Це формує здоровий емоційний інтелект."
+                }
+            ];
+
+            var quizIndex = 0;
+            var quizScore = 0;
+            var answered = false;
+
+            var quizCounter = document.getElementById("quizCounter");
+            var quizScoreEl = document.getElementById("quizScore");
+            var situationBox = document.getElementById("situationBox");
+            var optionsList = document.getElementById("optionsList");
+            var feedbackBox = document.getElementById("feedbackBox");
+            var nextSituationBtn = document.getElementById("nextSituationBtn");
+
+            function renderSituation() {
+                var s = SITUATIONS[quizIndex];
+                answered = false;
+                quizCounter.textContent = "Ситуація " + (quizIndex + 1) + " з " + SITUATIONS.length;
+                quizScoreEl.textContent = "Правильно: " + quizScore + " / " + SITUATIONS.length;
+                situationBox.innerHTML = '<div class="situation-title">' + s.title + '</div><div class="situation-text">' + s.text + '</div>';
+                optionsList.innerHTML = "";
+                feedbackBox.classList.remove("show");
+                nextSituationBtn.style.display = "none";
+
+                s.options.forEach(function (opt) {
+                    var btn = document.createElement("button");
+                    btn.type = "button";
+                    btn.className = "option-btn";
+                    btn.textContent = opt.text;
+                    btn.addEventListener("click", function () {
+                        if (answered) return;
+                        answered = true;
+                        optionsList.querySelectorAll(".option-btn").forEach(function (b) { b.disabled = true; });
+                        if (opt.correct) {
+                            btn.classList.add("correct");
+                            quizScore++;
+                            quizScoreEl.textContent = "Правильно: " + quizScore + " / " + SITUATIONS.length;
+                            playTone("success");
+                            feedbackBox.innerHTML = "✅ <strong>Чудовий вибір!</strong> " + s.explain;
+                        } else {
+                            btn.classList.add("wrong");
+                            playTone("soft");
+                            feedbackBox.innerHTML = "💡 <strong>Спробуймо інакше:</strong> " + s.explain;
+                        }
+                        feedbackBox.classList.add("show");
+                        if (quizIndex < SITUATIONS.length - 1) {
+                            nextSituationBtn.style.display = "inline-flex";
+                        } else {
+                            showToast("Тренажер пройдено! Правильно: " + quizScore + " / " + SITUATIONS.length);
+                        }
+                    });
+                    optionsList.appendChild(btn);
+                });
+            }
+
+            nextSituationBtn.addEventListener("click", function () {
+                if (quizIndex < SITUATIONS.length - 1) {
+                    quizIndex++;
+                    renderSituation();
+                    playTone("click");
+                }
+            });
+
+            document.getElementById("restartQuizBtn").addEventListener("click", function () {
+                quizIndex = 0;
+                quizScore = 0;
+                renderSituation();
+                playTone("click");
+            });
+
+            renderSituation();
+
+            /* ---------------------------------------------------------
+               6. МОДУЛЬ 3: ПРАКТИКУМ (ВКЛАДКИ)
+               --------------------------------------------------------- */
+            document.querySelectorAll(".tab-btn").forEach(function (btn) {
+                btn.addEventListener("click", function () {
+                    var target = btn.getAttribute("data-tab");
+                    document.querySelectorAll(".tab-btn").forEach(function (b) {
+                        b.classList.remove("active");
+                        b.setAttribute("aria-selected", "false");
+                    });
+                    document.querySelectorAll(".tab-panel").forEach(function (p) { p.classList.remove("active"); });
+                    btn.classList.add("active");
+                    btn.setAttribute("aria-selected", "true");
+                    document.getElementById(target).classList.add("active");
+                    playTone("click");
+                });
+            });
+
+            // Вкладка 1: Дихання
+            var breathTimer = null;
+            var breathIn = false;
+            var cloudCircle = document.getElementById("cloudCircle");
+            var breathLabel = document.getElementById("breathLabel");
+            var toggleBreathBtn = document.getElementById("toggleBreathBtn");
+
+            function stepBreath() {
+                breathIn = !breathIn;
+                cloudCircle.classList.toggle("inhale", breathIn);
+                breathLabel.textContent = breathIn ? "Вдихаємо носиком… (1-2-3)" : "Повільно видихаємо… (1-2-3)";
+            }
+
+            toggleBreathBtn.addEventListener("click", function () {
+                if (breathTimer) {
+                    clearInterval(breathTimer);
+                    breathTimer = null;
+                    cloudCircle.classList.remove("inhale");
+                    breathLabel.textContent = "Пауза. Ви молодець!";
+                    toggleBreathBtn.textContent = "▶ Почати дихання";
+                    playTone("click");
+                } else {
+                    stepBreath();
+                    breathTimer = setInterval(stepBreath, 3400);
+                    toggleBreathBtn.textContent = "⏸ Зупинити";
+                    playTone("success");
+                }
+            });
+
+            // Вкладка 2: Обійми Duckling
+            var HUG_PHRASES = [
+                "Я поруч із тобою — усе добре!",
+                "Твої почуття важливі, обіймаю!",
+                "Ми впораємося разом!",
+                "You are safe! (Ти в безпеці!)"
+            ];
+            var hugIndex = 0;
+            var ducklingEmoji = document.getElementById("ducklingEmoji");
+            var hugPhrase = document.getElementById("hugPhrase");
+
+            function doHug() {
+                ducklingEmoji.classList.remove("hugged");
+                void ducklingEmoji.offsetWidth;
+                ducklingEmoji.classList.add("hugged");
+                hugPhrase.textContent = "💛 " + HUG_PHRASES[hugIndex % HUG_PHRASES.length];
+                hugIndex++;
+                playTone("success");
+                setTimeout(function () { ducklingEmoji.classList.remove("hugged"); }, 350);
+            }
+
+            document.getElementById("hugBtn").addEventListener("click", doHug);
+            ducklingEmoji.addEventListener("click", doHug);
+
+            // Вкладка 3: Сортування «Коробка слів-помічників»
+            var SORT_ITEMS = [
+                { id: "s1", text: "«Я поруч із тобою»", type: "helper" },
+                { id: "s2", text: "«Ти маєш право злитися»", type: "helper" },
+                { id: "s3", text: "«Не плач, нічого не сталося!»", type: "blocker" },
+                { id: "s4", text: "«Не будь жадібним!»", type: "blocker" },
+                { id: "s5", text: "«Давай подихаємо разом»", type: "helper" },
+                { id: "s6", text: "«Заспокойся негайно!»", type: "blocker" }
+            ];
+
+            var sortPool = document.getElementById("sortPool");
+            var boxHelper = document.getElementById("boxHelper");
+            var boxBlocker = document.getElementById("boxBlocker");
+            var sortMsg = document.getElementById("sortMsg");
+            var selectedSortChip = null;
+            var sortPlaced = 0;
+
+            function shuffle(arr) {
+                var a = arr.slice();
+                for (var i = a.length - 1; i > 0; i--) {
+                    var j = Math.floor(Math.random() * (i + 1));
+                    var tmp = a[i];
+                    a[i] = a[j];
+                    a[j] = tmp;
+                }
+                return a;
+            }
+
+            function placeSortChip(chip, box) {
+                if (!chip) return;
+                var expected = chip.getAttribute("data-type");
+                var target = box.getAttribute("data-type");
+                if (expected === target) {
+                    var tag = document.createElement("span");
+                    tag.className = "placed-tag";
+                    tag.textContent = chip.textContent;
+                    box.querySelector(".sort-box-items").appendChild(tag);
+                    chip.parentNode.removeChild(chip);
+                    selectedSortChip = null;
+                    sortPlaced++;
+                    playTone("success");
+                    if (sortPlaced === SORT_ITEMS.length) {
+                        sortMsg.textContent = "🎉 Браво! Усі фрази розкладено правильно!";
+                    } else {
+                        sortMsg.textContent = "Супер! Правильна коробка!";
+                    }
+                } else {
+                    playTone("soft");
+                    sortMsg.textContent = "Спробуйте іншу коробку — ця фраза діє інакше!";
+                }
+            }
+
+            function initSort() {
+                sortPool.innerHTML = "";
+                boxHelper.querySelector(".sort-box-items").innerHTML = "";
+                boxBlocker.querySelector(".sort-box-items").innerHTML = "";
+                sortMsg.textContent = "";
+                selectedSortChip = null;
+                sortPlaced = 0;
+
+                shuffle(SORT_ITEMS).forEach(function (item) {
+                    var chip = document.createElement("button");
+                    chip.type = "button";
+                    chip.className = "sort-chip";
+                    chip.draggable = true;
+                    chip.textContent = item.text;
+                    chip.setAttribute("data-type", item.type);
+
+                    chip.addEventListener("click", function () {
+                        var already = chip.classList.contains("selected");
+                        sortPool.querySelectorAll(".sort-chip").forEach(function (c) { c.classList.remove("selected"); });
+                        if (!already) {
+                            chip.classList.add("selected");
+                            selectedSortChip = chip;
+                            playTone("click");
+                        } else {
+                            selectedSortChip = null;
+                        }
+                    });
+                    chip.addEventListener("dragstart", function () { selectedSortChip = chip; });
+                    sortPool.appendChild(chip);
+                });
+            }
+
+            [boxHelper, boxBlocker].forEach(function (box) {
+                box.addEventListener("click", function () {
+                    if (selectedSortChip) placeSortChip(selectedSortChip, box);
+                });
+                box.addEventListener("dragover", function (e) {
+                    e.preventDefault();
+                    box.classList.add("drag-over");
+                });
+                box.addEventListener("dragleave", function () { box.classList.remove("drag-over"); });
+                box.addEventListener("drop", function (e) {
+                    e.preventDefault();
+                    box.classList.remove("drag-over");
+                    placeSortChip(selectedSortChip, box);
+                });
+            });
+
+            document.getElementById("resetSortBtn").addEventListener("click", function () {
+                initSort();
+                playTone("click");
+            });
+
+            initSort();
+
+            /* ---------------------------------------------------------
+               7. МОДУЛЬ 4: МІНІ-ПЛАН НА 7 ДНІВ (localStorage)
+               --------------------------------------------------------- */
+            var DAYS = [
+                { day: "День 1", desc: "Назвіть вголос одну свою емоцію та емоцію малюка сьогодні." },
+                { day: "День 2", desc: "Послухайте разом 5 емоцій англійською (Happy, Sad, Angry, Scared, Calm)." },
+                { day: "День 3", desc: "Спробуйте вправу «Подихай як хмаринка» перед сном." },
+                { day: "День 4", desc: "Замість «не плач» скажіть: «Я поруч, мені важливі твої почуття»." },
+                { day: "День 5", desc: "Обійміться на 10 секунд із Duckling або улюбленою іграшкою." },
+                { day: "День 6", desc: "Пройдіть тренажер «Реакція дорослого» або пограйте у «Коробку слів-помічників»." },
+                { day: "День 7", desc: "Похваліть себе і дитину за теплий тиждень!" }
+            ];
+
+            var STORAGE_KEY = "intellect_baby_ei_checklist_v1";
+            var checklistState = [false, false, false, false, false, false, false];
+            try {
+                var raw = localStorage.getItem(STORAGE_KEY);
+                if (raw) {
+                    var parsed = JSON.parse(raw);
+                    if (Array.isArray(parsed) && parsed.length === 7) checklistState = parsed;
+                }
+            } catch (e) {}
+
+            var checklistGrid = document.getElementById("checklistGrid");
+            var checklistCount = document.getElementById("checklistCount");
+            var checklistFill = document.getElementById("checklistFill");
+
+            function updateChecklistUI() {
+                var done = checklistState.filter(Boolean).length;
+                checklistCount.textContent = done + " / 7 днів";
+                checklistFill.style.width = Math.round((done / 7) * 100) + "%";
+            }
+
+            function renderChecklist() {
+                checklistGrid.innerHTML = "";
+                DAYS.forEach(function (d, i) {
+                    var label = document.createElement("label");
+                    label.className = "check-row" + (checklistState[i] ? " done" : "");
+                    label.innerHTML =
+                        '<input type="checkbox" ' + (checklistState[i] ? "checked" : "") + '>' +
+                        '<div>' +
+                            '<div class="check-day">' + d.day + '</div>' +
+                            '<div class="check-desc">' + d.desc + '</div>' +
+                        '</div>';
+                    var cb = label.querySelector("input");
+                    cb.addEventListener("change", function () {
+                        checklistState[i] = cb.checked;
+                        label.classList.toggle("done", cb.checked);
+                        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(checklistState)); } catch (e) {}
+                        updateChecklistUI();
+                        playTone(cb.checked ? "success" : "click");
+                    });
+                    checklistGrid.appendChild(label);
+                });
+                updateChecklistUI();
+            }
+
+            document.getElementById("resetChecklistBtn").addEventListener("click", function () {
+                checklistState = [false, false, false, false, false, false, false];
+                try { localStorage.setItem(STORAGE_KEY, JSON.stringify(checklistState)); } catch (e) {}
+                renderChecklist();
+                playTone("soft");
+                showToast("Відмітки очищено");
+            });
+
+            renderChecklist();
+
+            /* ---------------------------------------------------------
+               8. КОПІЮВАННЯ КОНСПЕКТУ ТА ЗАВАНТАЖЕННЯ ПАМ’ЯТКИ (.TXT)
+               --------------------------------------------------------- */
+            var exportText = [
+                "КОНСПЕКТ ОНЛАЙН-ТРЕНІНГУ: РОЗВИТОК ЕМОЦІЙНОГО ІНТЕЛЕКТУ ДОШКІЛЬНИКА",
+                "Білінгвальна парціальна програма «Intellect Baby!» • 4-й рік життя (3–4 роки)",
+                "=========================================================================",
+                "",
+                "5 БАЗОВИХ ЕМОЦІЙ (UA + EN):",
+                "• Happy [хепі] — радісний / щасливий",
+                "• Sad [сед] — сумний",
+                "• Angry [енґрі] — сердитий",
+                "• Scared [скеад] — наляканий",
+                "• Calm [ка:м] — спокійний",
+                "",
+                "СЛОВА-ПОМІЧНИКИ НА ЩОДЕНЬ:",
+                "• «Я поруч із тобою»",
+                "• «Ти маєш право злитися / сумувати»",
+                "• «Давай подихаємо як хмаринка»",
+                "• «Ти в безпеці» (You are safe!)",
+                "",
+                "Білінгвальна парціальна програма «Intellect Baby!» • Онлайн-тренінг для батьків"
+            ].join("\n");
+
+            document.getElementById("copyBtn").addEventListener("click", function () {
+                try {
+                    var ta = document.createElement("textarea");
+                    ta.value = exportText;
+                    ta.style.position = "fixed";
+                    ta.style.opacity = "0";
+                    document.body.appendChild(ta);
+                    ta.select();
+                    ta.setSelectionRange(0, 99999);
+                    var ok = document.execCommand("copy");
+                    document.body.removeChild(ta);
+                    if (ok) {
+                        playTone("success");
+                        showToast("Конспект скопійовано у чат!");
+                    } else {
+                        showToast("Не вдалося скопіювати автоматично");
+                    }
+                } catch (e) {
+                    showToast("Помилка під час копіювання");
+                }
+            });
+
+            document.getElementById("downloadBtn").addEventListener("click", function () {
+                try {
+                    var blob = new Blob(["\uFEFF" + exportText], { type: "text/plain;charset=utf-8" });
+                    var url = URL.createObjectURL(blob);
+                    var a = document.createElement("a");
+                    a.href = url;
+                    a.download = "intellect_baby_ei_training.txt";
+                    document.body.appendChild(a);
+                    a.click();
+                    document.body.removeChild(a);
+                    URL.revokeObjectURL(url);
+                    playTone("success");
+                    showToast("Файл intellect_baby_ei_training.txt завантажено!");
+                } catch (e) {
+                    showToast("Не вдалося завантажити файл");
+                }
+            });
+        })();
+    </script>
+</body>
+</html>
